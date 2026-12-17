@@ -1,0 +1,12 @@
+{
+  "game": "OPERATOR",
+  "steam_app_id": 1913370,
+  "tested_game_version": "0.10.0",
+  "mod_version": "2.0.0",
+  "dict_version": "2026.12.17.1",
+  "min_mod_version": "2.0.0",
+  "download_url": "https://github.com/ImmotalFOX/operator-ru-pro/releases/latest",
+  "dict_url": "https://raw.githubusercontent.com/ImmotalFOX/operator-ru-pro/main/localization/ru.json",
+  "patterns_url": "https://raw.githubusercontent.com/ImmotalFOX/operator-ru-pro/main/localization/patterns.json",
+  "ignore_url": "https://raw.githubusercontent.com/ImmotalFOX/operator-ru-pro/main/localization/ignore.json"
+}
