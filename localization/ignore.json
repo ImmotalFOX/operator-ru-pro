@@ -1,0 +1,17 @@
+{
+  "exact": [
+    "M4A1", "MK18", "HK416", "MP5", "MP7", "MP7A2", "AK-105", "MK14", "SR-25", "M110",
+    "G17", "G19", "M9", "P320", "SIG MCX", "SCAR-L", "SCAR-H",
+    "EOTech", "EXPS3", "T-2", "Aimpoint", "ACOG", "ELCAN", "LPVO", "Vortex",
+    "PEQ-15", "NGAL", "DBAL", "PVS-14", "PVS-31", "GPNVG-18",
+    "SAPI", "ESAPI", "XSAPI", "NIJ III", "NIJ III+", "NIJ IV",
+    "NVG", "IR", "HUD", "FPS", "ADS", "CQD", "CQB", "VIP", "AI", "OpFor",
+    "DLSS", "FSR", "TAA", "SMAA", "SSGI", "SSR", "V-Sync", "VSync"
+  ],
+  "regex": [
+    "^\\d+(\\.\\d+)?\\s*[x×]\\s*\\d+(\\.\\d+)?\\s*(mm|мм|ACP|Win|Mag|Rem)?$",
+    "^[\\d\\s.,:%/\\-+msMSxX]+$",
+    "^\\d{1,2}:\\d{2}(:\\d{2})?$",
+    "^v?\\d+\\.\\d+(\\.\\d+)?([a-zA-Z0-9\\-]+)?$"
+  ]
+}
