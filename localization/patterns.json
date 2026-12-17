@@ -1,1 +1,16 @@
-
+[
+  { "Pattern": "^Holds (\\d+) rifle magazines?$", "Replacement": "Вмещает $1 маг. (винтовоч.)" },
+  { "Pattern": "^Holds (\\d+) pistol magazines?$", "Replacement": "Вмещает $1 маг. (пистолет.)" },
+  { "Pattern": "^Holds (\\d+) drum magazines?$", "Replacement": "Вмещает $1 барабан. маг." },
+  { "Pattern": "^Holds (\\d+) grenades?$", "Replacement": "Вмещает $1 гранат(ы)" },
+  { "Pattern": "^Holds (\\d+) charges?$", "Replacement": "Вмещает $1 заряд(ов)" },
+  { "Pattern": "^Holds (\\d+) medical items?$", "Replacement": "Вмещает $1 мед. предмет(ов)" },
+  { "Pattern": "^(\\d+) OPTIONS$", "Replacement": "ВАРИАНТОВ: $1" },
+  { "Pattern": "^(\\d+) PARTS FITTED$", "Replacement": "ДЕТАЛЕЙ: $1" },
+  { "Pattern": "^ALL (\\d+)$", "Replacement": "ВСЕ $1" },
+  { "Pattern": "^(\\d+) of (\\d+) earned$", "Replacement": "Получено: $1 из $2" },
+  { "Pattern": "^(\\d+/\\d+) EQUIPPED$", "Replacement": "НАДЕТО: $1" },
+  { "Pattern": "^(\\d+[.,]\\d+)\\s*kg$", "Replacement": "$1 кг" },
+  { "Pattern": "^(\\d+[.,]\\d+)\\s*KG$", "Replacement": "$1 КГ" },
+  { "Pattern": "^(\\d+) SEC$", "Replacement": "$1 СЕК" }
+]
